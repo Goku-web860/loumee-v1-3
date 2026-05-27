@@ -1,0 +1,19 @@
+{
+  "app": "Loumee.V1.3",
+  "computerVisionStatus": "not_installed",
+  "policy": "Do not generate disease labels from images until a real trained model is present and validated.",
+  "acceptableModelFormats": ["TensorFlow.js graph model", "ONNX runtime web model"],
+  "minimumRequirements": [
+    "documented crop and disease class list",
+    "training dataset provenance",
+    "validation metrics separated from training data",
+    "local field-image validation for Manipur conditions",
+    "confidence threshold and out-of-distribution rejection",
+    "human-readable disclaimer for non-lab diagnosis"
+  ],
+  "candidatePublicDatasetReference": {
+    "name": "PlantVillage via TensorFlow Datasets",
+    "url": "https://www.tensorflow.org/datasets/catalog/plant_village",
+    "note": "TFDS states PlantVillage contains 54,303 healthy and unhealthy leaf images across 38 categories. It is useful but not enough by itself for any-plant, field-ready diagnosis."
+  }
+}
